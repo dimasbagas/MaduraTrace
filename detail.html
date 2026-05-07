@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MaduraTrace - Batik Gentongan Tulis Provenance</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-container": "#4b2e24",
+                      "primary-fixed-dim": "#a0d1bc",
+                      "on-tertiary-container": "#be9588",
+                      "on-primary-container": "#79a894",
+                      "on-primary": "#ffffff",
+                      "surface-container-highest": "#e1e3e2",
+                      "surface-bright": "#f8faf9",
+                      "surface-container-low": "#f2f4f3",
+                      "secondary-fixed": "#ffdea7",
+                      "background": "#f8faf9",
+                      "surface": "#f8faf9",
+                      "inverse-primary": "#a0d1bc",
+                      "on-secondary-fixed": "#271900",
+                      "on-background": "#191c1c",
+                      "primary-container": "#0b3d2e",
+                      "tertiary-fixed": "#ffdbcf",
+                      "on-tertiary-fixed-variant": "#5e3f35",
+                      "inverse-on-surface": "#eff1f0",
+                      "tertiary": "#321911",
+                      "surface-container": "#eceeed",
+                      "outline-variant": "#c0c8c3",
+                      "surface-container-high": "#e6e9e8",
+                      "primary-fixed": "#bcedd7",
+                      "on-secondary-fixed-variant": "#5e4200",
+                      "on-primary-fixed": "#002116",
+                      "surface-container-lowest": "#ffffff",
+                      "tertiary-fixed-dim": "#e9bdae",
+                      "on-tertiary-fixed": "#2d150d",
+                      "on-secondary-container": "#765400",
+                      "on-error-container": "#93000a",
+                      "on-error": "#ffffff",
+                      "on-surface-variant": "#414944",
+                      "surface-tint": "#396756",
+                      "secondary-fixed-dim": "#f1bf5f",
+                      "on-secondary": "#ffffff",
+                      "on-primary-fixed-variant": "#214f3f",
+                      "outline": "#717974",
+                      "secondary-container": "#fdca69",
+                      "primary": "#00261b",
+                      "error": "#ba1a1a",
+                      "surface-variant": "#e1e3e2",
+                      "surface-dim": "#d8dada",
+                      "secondary": "#7c5800",
+                      "on-tertiary": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "on-surface": "#191c1c",
+                      "inverse-surface": "#2e3131"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {},
+              "fontFamily": {
+                      "headline": [
+                              "Manrope"
+                      ],
+                      "body": [
+                              "Inter"
+                      ],
+                      "label": [
+                              "Inter"
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="bg-[#f8faf9] dark:bg-[#00261b] text-[#00261b] dark:text-[#f8faf9] font-manrope font-bold text-lg docked full-width top-0 shadow-none flex justify-between items-center px-8 py-4 w-full sticky z-50 transition-colors duration-300">
+<div class="text-2xl font-extrabold tracking-tight text-[#00261b] dark:text-[#f8faf9] hover:scale-95 duration-150 transition-transform cursor-pointer">
+            MaduraTrace
+        </div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-[#191c1c] dark:text-[#e1e3e2] opacity-80 hover:text-[#7c5800] dark:hover:text-[#fdca69] transition-colors duration-300" href="#">Heritage</a>
+<a class="text-[#191c1c] dark:text-[#e1e3e2] opacity-80 hover:text-[#7c5800] dark:hover:text-[#fdca69] transition-colors duration-300" href="#">Traceability</a>
+<a class="text-[#7c5800] dark:text-[#fdca69] font-bold border-b-2 border-[#7c5800] pb-1 hover:text-[#7c5800] dark:hover:text-[#fdca69] transition-colors duration-300" href="#">Verify</a>
+<a class="text-[#191c1c] dark:text-[#e1e3e2] opacity-80 hover:text-[#7c5800] dark:hover:text-[#fdca69] transition-colors duration-300" href="#">Marketplace</a>
+</div>
+<div class="flex items-center space-x-4">
+<span class="material-symbols-outlined hover:text-[#7c5800] dark:hover:text-[#fdca69] transition-colors duration-300 cursor-pointer" data-icon="account_circle">account_circle</span>
+</div>
+</nav>
+<div class="h-px w-full bg-[#f2f4f3] dark:bg-[#0b3d2e]"></div>
+<!-- Main Content -->
+<main class="max-w-7xl mx-auto px-6 py-12 lg:px-8 space-y-24">
+<!-- 1. Product Hero -->
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="relative rounded-xl overflow-hidden aspect-[4/5] bg-surface-container-low shadow-[0_32px_64px_-12px_rgba(25,28,28,0.06)]">
+<img alt="Batik pattern" class="w-full h-full object-cover" data-alt="close-up view of intricate handmade Indonesian Batik Gentongan fabric with deep green and gold motifs, natural organic textures, high quality lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-yJX4BpSJ6G6PKo5w8vzTSsac3ZgBaeyjpumIiOCS9jdeB4QzEJW6KS2QL9Pv45kRFCubxq63wYwcRdax-nZqs2hryOigaQT-0V6atLPnNypWHjQa3GN2vMnCY3_hCFpaEmzA4LaQ_KgvR996NgxWHTyubrN3CAnj8_GIfJ1Shs4B_aHtLPNoPfoOhSEJX1_gfGhr0ynQkjrdv7JJsw2DhnGYkvXrsMRnH5HFKZgbzBLQFnh_x_JRnVSllLIOThyX3vhqktoAJPU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
+<div class="absolute bottom-8 left-8 right-8">
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed text-label-sm font-semibold tracking-wide mb-4">
+                        Authenticity Verified
+                        <span class="material-symbols-outlined ml-1 text-[16px]" data-icon="verified">verified</span>
+</span>
+<h1 class="font-headline text-5xl font-bold text-on-primary mb-2">Batik Gentongan Tulis</h1>
+<p class="text-on-primary/80 font-body text-lg">Motif: Sekar Jagad • Artisan: Ibu Siti Nurhaliza</p>
+</div>
+</div>
+<div class="space-y-8">
+<div>
+<h2 class="font-headline text-3xl font-bold text-primary mb-4">Heritage &amp; Origin</h2>
+<p class="text-on-surface-variant font-body text-lg leading-relaxed">
+                        This exquisite piece represents the pinnacle of Madurese craftsmanship. The 'Gentongan' technique requires months of natural dyeing in clay pots, producing a depth of color that industrial methods cannot replicate.
+                    </p>
+</div>
+<!-- 4. Heritage Context (Bento Grid Style) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="bg-surface-container-low rounded-xl p-6 hover:bg-surface-container transition-colors duration-300">
+<span class="material-symbols-outlined text-secondary mb-4 text-3xl" data-icon="water_drop">water_drop</span>
+<h3 class="font-headline font-bold text-xl text-primary mb-2">Natural Dyes</h3>
+<p class="text-sm text-on-surface-variant">Colored using indigo leaves and soga wood extracts, ensuring environmental harmony.</p>
+</div>
+<div class="bg-surface-container-low rounded-xl p-6 hover:bg-surface-container transition-colors duration-300">
+<span class="material-symbols-outlined text-secondary mb-4 text-3xl" data-icon="hourglass_empty">hourglass_empty</span>
+<h3 class="font-headline font-bold text-xl text-primary mb-2">Time Invested</h3>
+<p class="text-sm text-on-surface-variant">Over 180 days from the initial wax drawing (canting) to the final color setting.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. Provenance Timeline & 3. Tech Specs Layout -->
+<section class="grid grid-cols-1 lg:grid-cols-3 gap-16">
+<!-- Provenance Timeline -->
+<div class="lg:col-span-2 space-y-8">
+<h2 class="font-headline text-3xl font-bold text-primary border-b border-surface-container-high pb-4">The Digital Loom</h2>
+<div class="relative pl-8 space-y-12 before:absolute before:inset-0 before:ml-[15px] before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-[2px] before:bg-outline-variant/20">
+<!-- Node 1 -->
+<div class="relative flex items-start group">
+<div class="absolute left-[-32px] w-4 h-4 rounded-full bg-secondary ring-4 ring-surface shadow-[0_0_0_8px_rgba(253,202,105,0.2)] z-10 mt-1.5 transition-all duration-300 group-hover:scale-110"></div>
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_8px_24px_-8px_rgba(25,28,28,0.04)] w-full border border-surface-container-low hover:shadow-[0_16px_32px_-8px_rgba(25,28,28,0.08)] transition-shadow duration-300">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline font-bold text-lg text-primary">Registration &amp; Creation</h3>
+<span class="text-sm text-secondary font-medium">Oct 12, 2023</span>
+</div>
+<p class="text-on-surface-variant text-sm mb-4">Artisan: Ibu Siti Nurhaliza • Location: Tanjungbumi, Madura</p>
+<div class="bg-surface-container-low rounded-lg p-3 text-xs font-mono text-on-surface-variant flex items-center justify-between">
+<span>Hash: 0x8f4d...3e9a</span>
+<span class="material-symbols-outlined text-[16px] text-secondary cursor-pointer" data-icon="content_copy">content_copy</span>
+</div>
+</div>
+</div>
+<!-- Node 2 -->
+<div class="relative flex items-start group">
+<div class="absolute left-[-32px] w-4 h-4 rounded-full bg-secondary ring-4 ring-surface shadow-[0_0_0_8px_rgba(253,202,105,0.2)] z-10 mt-1.5 transition-all duration-300 group-hover:scale-110"></div>
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_8px_24px_-8px_rgba(25,28,28,0.04)] w-full border border-surface-container-low hover:shadow-[0_16px_32px_-8px_rgba(25,28,28,0.08)] transition-shadow duration-300">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline font-bold text-lg text-primary">Quality Assurance Verification</h3>
+<span class="text-sm text-secondary font-medium">Nov 05, 2023</span>
+</div>
+<p class="text-on-surface-variant text-sm mb-4">Verified by: Madura Batik Cooperative Authority</p>
+<div class="bg-surface-container-low rounded-lg p-3 text-xs font-mono text-on-surface-variant flex items-center justify-between">
+<span>Hash: 0x2a1b...7c4f</span>
+<span class="material-symbols-outlined text-[16px] text-secondary cursor-pointer" data-icon="content_copy">content_copy</span>
+</div>
+</div>
+</div>
+<!-- Node 3 -->
+<div class="relative flex items-start group">
+<div class="absolute left-[-32px] w-4 h-4 rounded-full bg-surface-container-highest ring-4 ring-surface z-10 mt-1.5 transition-all duration-300 group-hover:scale-110"></div>
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_8px_24px_-8px_rgba(25,28,28,0.04)] w-full border border-surface-container-low hover:shadow-[0_16px_32px_-8px_rgba(25,28,28,0.08)] transition-shadow duration-300 opacity-80">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline font-bold text-lg text-primary">Distribution &amp; Retail</h3>
+<span class="text-sm text-on-surface-variant font-medium">Nov 20, 2023</span>
+</div>
+<p class="text-on-surface-variant text-sm mb-4">Transferred to: Nusantara Heritage Gallery, Jakarta</p>
+<div class="bg-surface-container-low rounded-lg p-3 text-xs font-mono text-on-surface-variant flex items-center justify-between">
+<span>Hash: 0x9e3d...1f8b</span>
+<span class="material-symbols-outlined text-[16px] text-secondary cursor-pointer" data-icon="content_copy">content_copy</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Technical Specs Sidebar -->
+<div class="lg:col-span-1">
+<div class="bg-gradient-to-br from-primary to-primary-container rounded-xl p-8 shadow-[0_32px_64px_-12px_rgba(25,28,28,0.06)] sticky top-32 text-on-primary">
+<div class="flex items-center space-x-3 mb-6 border-b border-primary-fixed/20 pb-4">
+<span class="material-symbols-outlined text-secondary-container text-3xl" data-icon="account_tree">account_tree</span>
+<h3 class="font-headline font-bold text-xl">Ledger Details</h3>
+</div>
+<div class="space-y-6">
+<div>
+<span class="text-sm text-on-primary/60 block mb-1">Contract Address</span>
+<div class="bg-surface-variant/20 backdrop-blur-[20px] rounded p-2 flex items-center justify-between border border-outline-variant/20">
+<span class="font-mono text-sm truncate mr-4">0x742d35Cc6634C0532925a3b844Bc454e4438f44e</span>
+<span class="material-symbols-outlined text-[16px] cursor-pointer hover:text-secondary-container transition-colors" data-icon="content_copy">content_copy</span>
+</div>
+</div>
+<div>
+<span class="text-sm text-on-primary/60 block mb-1">Token Standard</span>
+<p class="font-medium">ERC-721 (Non-Fungible)</p>
+</div>
+<div>
+<span class="text-sm text-on-primary/60 block mb-1">Token ID</span>
+<p class="font-medium">#8492</p>
+</div>
+<div>
+<span class="text-sm text-on-primary/60 block mb-1">Blockchain</span>
+<p class="font-medium flex items-center">
+                                Polygon Network
+                                <span class="material-symbols-outlined ml-2 text-[16px] text-secondary-container" data-icon="check_circle">check_circle</span>
+</p>
+</div>
+</div>
+<button class="mt-8 w-full bg-secondary-container text-on-secondary-container font-bold rounded-xl py-4 px-6 hover:bg-secondary transition-colors duration-300 flex items-center justify-center space-x-2">
+<span>View on Explorer</span>
+<span class="material-symbols-outlined text-[20px]" data-icon="open_in_new">open_in_new</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#321911] dark:bg-[#1a0d09] text-[#f8faf9] font-inter text-sm tracking-wide full-width mt-24">
+<div class="w-full py-12 px-8 flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto space-y-6 md:space-y-0">
+<div class="text-xl font-bold text-[#fdca69] ease-in-out duration-200">
+                MaduraTrace
+            </div>
+<div class="flex flex-wrap justify-center gap-6 md:gap-8">
+<a class="text-[#e1e3e2] opacity-70 hover:opacity-100 hover:text-[#fdca69] transition-opacity ease-in-out duration-200" href="#">Provenance Protocol</a>
+<a class="text-[#e1e3e2] opacity-70 hover:opacity-100 hover:text-[#fdca69] transition-opacity ease-in-out duration-200" href="#">Artisan Registry</a>
+<a class="text-[#e1e3e2] opacity-70 hover:opacity-100 hover:text-[#fdca69] transition-opacity ease-in-out duration-200" href="#">Privacy Policy</a>
+<a class="text-[#e1e3e2] opacity-70 hover:opacity-100 hover:text-[#fdca69] transition-opacity ease-in-out duration-200" href="#">Technical Whitepaper</a>
+</div>
+<div class="text-[#e1e3e2] opacity-70 text-xs">
+                © 2024 MaduraTrace Blockchain Provenance. All rights reserved.
+            </div>
+</div>
+</footer>
+</body></html>

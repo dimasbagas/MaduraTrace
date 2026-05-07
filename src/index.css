@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --color-on-surface: #191c1c;
+  --color-primary-fixed-dim: #a0d1bc;
+  --color-inverse-surface: #2e3131;
+  --color-on-primary-container: #79a894;
+  --color-error-container: #ffdad6;
+  --color-secondary: #7c5800;
+  --color-on-secondary-fixed-variant: #5e4200;
+  --color-surface-tint: #396756;
+  --color-surface-bright: #f8faf9;
+  --color-tertiary-container: #4b2e24;
+  --color-outline: #717974;
+  --color-surface: #f8faf9;
+  --color-on-primary-fixed: #002116;
+  --color-surface-container-highest: #e1e3e2;
+  --color-outline-variant: #c0c8c3;
+  --color-error: #ba1a1a;
+  --color-on-background: #191c1c;
+  --color-secondary-container: #fdca69;
+  --color-secondary-fixed: #ffdea7;
+  --color-on-secondary-fixed: #271900;
+  --color-on-secondary-container: #765400;
+  --color-tertiary-fixed: #ffdbcf;
+  --color-on-error: #ffffff;
+  --color-surface-container-lowest: #ffffff;
+  --color-secondary-fixed-dim: #f1bf5f;
+  --color-on-primary: #ffffff;
+  --color-on-tertiary-container: #be9588;
+  --color-background: #f8faf9;
+  --color-primary-container: #0b3d2e;
+  --color-tertiary-fixed-dim: #e9bdae;
+  --color-on-surface-variant: #414944;
+  --color-inverse-on-surface: #eff1f0;
+  --color-inverse-primary: #a0d1bc;
+  --color-surface-container: #eceeed;
+  --color-on-tertiary-fixed-variant: #5e3f35;
+  --color-tertiary: #321911;
+  --color-on-secondary: #ffffff;
+  --color-surface-dim: #d8dada;
+  --color-on-error-container: #93000a;
+  --color-primary-fixed: #bcedd7;
+  --color-on-primary-fixed-variant: #214f3f;
+  --color-surface-variant: #e1e3e2;
+  --color-surface-container-low: #f2f4f3;
+  --color-on-tertiary-fixed: #2d150d;
+  --color-primary: #00261b;
+  --color-surface-container-high: #e6e9e8;
+  --color-on-tertiary: #ffffff;
+
+  --font-headline: "Manrope", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Inter", sans-serif;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.icon-fill {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, #00261b 0%, #0b3d2e 100%);
+}
+
+.glass-panel {
+  background: rgba(225, 227, 226, 0.6);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+body {
+  margin: 0;
+  width: 100%;
+}

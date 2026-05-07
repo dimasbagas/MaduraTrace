@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MaduraTrace - Check Authenticity</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface": "#191c1c",
+                        "primary-fixed-dim": "#a0d1bc",
+                        "inverse-surface": "#2e3131",
+                        "on-primary-container": "#79a894",
+                        "error-container": "#ffdad6",
+                        "secondary": "#7c5800",
+                        "on-secondary-fixed-variant": "#5e4200",
+                        "surface-tint": "#396756",
+                        "surface-bright": "#f8faf9",
+                        "tertiary-container": "#4b2e24",
+                        "outline": "#717974",
+                        "surface": "#f8faf9",
+                        "on-primary-fixed": "#002116",
+                        "surface-container-highest": "#e1e3e2",
+                        "outline-variant": "#c0c8c3",
+                        "error": "#ba1a1a",
+                        "on-background": "#191c1c",
+                        "secondary-container": "#fdca69",
+                        "secondary-fixed": "#ffdea7",
+                        "on-secondary-fixed": "#271900",
+                        "on-secondary-container": "#765400",
+                        "tertiary-fixed": "#ffdbcf",
+                        "on-error": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed-dim": "#f1bf5f",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-container": "#be9588",
+                        "background": "#f8faf9",
+                        "primary-container": "#0b3d2e",
+                        "tertiary-fixed-dim": "#e9bdae",
+                        "on-surface-variant": "#414944",
+                        "inverse-on-surface": "#eff1f0",
+                        "inverse-primary": "#a0d1bc",
+                        "surface-container": "#eceeed",
+                        "on-tertiary-fixed-variant": "#5e3f35",
+                        "tertiary": "#321911",
+                        "on-secondary": "#ffffff",
+                        "surface-dim": "#d8dada",
+                        "on-error-container": "#93000a",
+                        "primary-fixed": "#bcedd7",
+                        "on-primary-fixed-variant": "#214f3f",
+                        "surface-variant": "#e1e3e2",
+                        "surface-container-low": "#f2f4f3",
+                        "on-tertiary-fixed": "#2d150d",
+                        "primary": "#00261b",
+                        "surface-container-high": "#e6e9e8",
+                        "on-tertiary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-[#f8faf9] dark:bg-[#00261b] w-full sticky top-0 z-50 transition-colors duration-300">
+<div class="bg-[#f2f4f3] dark:bg-[#0b3d2e] shadow-sm">
+<div class="flex justify-between items-center px-8 py-6 max-w-screen-2xl mx-auto">
+<a class="text-2xl font-bold tracking-tighter text-[#00261b] dark:text-white font-headline active:scale-95 transition-transform duration-200 hover:opacity-80" href="#">MaduraTrace</a>
+<nav class="hidden md:flex gap-8 items-center font-manrope text-sm font-medium tracking-wide">
+<a class="text-[#191c1c] dark:text-[#e1e3e2] hover:text-[#7c5800] dark:hover:text-[#fdca69] transition-all hover:opacity-80 active:scale-95 duration-200" href="#">Home</a>
+<a class="text-[#191c1c] dark:text-[#e1e3e2] hover:text-[#7c5800] dark:hover:text-[#fdca69] transition-all hover:opacity-80 active:scale-95 duration-200" href="#">Craftsman</a>
+<a class="text-[#191c1c] dark:text-[#e1e3e2] hover:text-[#7c5800] dark:hover:text-[#fdca69] transition-all hover:opacity-80 active:scale-95 duration-200" href="#">Distributor</a>
+<a class="text-[#7c5800] dark:text-[#fdca69] font-bold border-b-2 border-[#7c5800] dark:border-[#fdca69] pb-1 hover:opacity-80 active:scale-95 transition-transform duration-200" href="#">Check Authenticity</a>
+</nav>
+<button class="hidden md:block bg-primary text-on-primary rounded-xl px-6 py-2.5 font-label text-sm font-semibold hover:bg-primary-fixed-dim transition-colors duration-300 active:scale-95">
+                    Connect Wallet
+                </button>
+<button class="md:hidden text-primary p-2">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex flex-col items-center justify-center p-8 relative overflow-hidden">
+<!-- Decorative Background Elements -->
+<div class="absolute inset-0 z-0 opacity-10 pointer-events-none flex justify-center items-center">
+<div class="w-[800px] h-[800px] rounded-full bg-gradient-to-br from-primary to-transparent blur-[100px]"></div>
+</div>
+<div class="z-10 w-full max-w-3xl flex flex-col items-center text-center space-y-12">
+<!-- Hero Section -->
+<div class="space-y-6">
+<span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label text-sm font-semibold shadow-sm">
+<span class="material-symbols-outlined text-[18px]" data-icon="verified_user">verified_user</span>
+                    Digital Provenance
+                </span>
+<h1 class="font-headline text-5xl md:text-6xl font-extrabold text-primary leading-tight tracking-tight">
+                    Verify Your Batik Heritage
+                </h1>
+<p class="font-body text-lg text-on-surface-variant max-w-xl mx-auto leading-relaxed">
+                    Enter the unique trace ID found on your Madura Batik to instantly access its immutable history on the digital loom.
+                </p>
+</div>
+<!-- Search Console -->
+<div class="w-full max-w-2xl bg-surface-container-lowest rounded-xl shadow-[0_32px_64px_-12px_rgba(25,28,28,0.06)] p-2 flex flex-col md:flex-row gap-4 items-stretch relative overflow-hidden">
+<!-- Glassmorphism accent -->
+<div class="absolute inset-y-0 left-0 w-2 bg-gradient-to-b from-primary to-primary-container"></div>
+<div class="flex-grow relative pl-6 flex items-center">
+<span class="material-symbols-outlined text-outline-variant absolute left-6" data-icon="qr_code_scanner">qr_code_scanner</span>
+<input class="w-full bg-transparent border-none font-body text-on-surface placeholder:text-outline-variant focus:ring-0 text-lg py-4 pl-10 pr-4 outline-none transition-colors border-b-2 border-transparent focus:border-secondary" placeholder="Enter 16-character Trace ID (e.g., MTR-8X92-A1C4)" type="text"/>
+</div>
+<button class="bg-secondary-container text-on-secondary-container hover:bg-secondary-fixed-dim transition-colors duration-300 font-label font-bold text-base px-8 py-4 rounded-lg flex items-center justify-center gap-2 flex-shrink-0 group">
+<span>Verify Authenticity</span>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<!-- Trust Indicators -->
+<div class="flex flex-wrap justify-center gap-8 pt-8 opacity-80">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="link">link</span>
+</div>
+<div class="text-left">
+<p class="font-label text-xs font-bold text-on-surface uppercase tracking-wider">Immutable</p>
+<p class="font-body text-sm text-on-surface-variant">Blockchain Ledger</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="history_edu">history_edu</span>
+</div>
+<div class="text-left">
+<p class="font-label text-xs font-bold text-on-surface uppercase tracking-wider">Artisan</p>
+<p class="font-body text-sm text-on-surface-variant">Direct Origin</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="palette">palette</span>
+</div>
+<div class="text-left">
+<p class="font-label text-xs font-bold text-on-surface uppercase tracking-wider">Heritage</p>
+<p class="font-body text-sm text-on-surface-variant">Pattern Library</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f2f4f3] dark:bg-[#0b3d2e] w-full py-12 transition-colors duration-300 mt-auto shadow-[0_-4px_24px_rgba(25,28,28,0.02)]">
+<div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex flex-col items-center md:items-start gap-2">
+<span class="text-lg font-bold text-[#00261b] dark:text-[#fdca69] font-headline">MaduraTrace</span>
+<p class="text-xs text-on-surface-variant font-body">© 2024 MaduraTrace. Weaving Digital Provenance via The Digital Loom.</p>
+</div>
+<nav class="flex flex-wrap justify-center gap-6 font-inter text-xs uppercase tracking-widest">
+<a class="text-[#191c1c]/60 dark:text-[#e1e3e2]/60 hover:text-[#7c5800] dark:hover:text-[#fdca69] transition-colors" href="#">About Project</a>
+<a class="text-[#191c1c]/60 dark:text-[#e1e3e2]/60 hover:text-[#7c5800] dark:hover:text-[#fdca69] transition-colors" href="#">Privacy Policy</a>
+<a class="text-[#191c1c]/60 dark:text-[#e1e3e2]/60 hover:text-[#7c5800] dark:hover:text-[#fdca69] transition-colors" href="#">Blockchain Ledger</a>
+<a class="text-[#191c1c]/60 dark:text-[#e1e3e2]/60 hover:text-[#7c5800] dark:hover:text-[#fdca69] transition-colors" href="#">Batik Heritage</a>
+</nav>
+</div>
+</footer>
+</body></html>

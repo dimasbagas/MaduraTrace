@@ -1,0 +1,12 @@
+✅ Connect Wallet
+✅ Logout
+✅ Pengrajin (register + QR)
+✅ Distributor (update status)
+✅ Konsumen (cek data)
+✅ QR auto-fill
+
+✅ Pengrajin → create
+✅ Distributor → update
+✅ Konsumen → cek
+✅ QR → scan
+✅ Blockchain → aktif
